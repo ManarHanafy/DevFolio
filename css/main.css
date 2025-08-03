@@ -1,0 +1,292 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*navbar*/
+
+.home a{
+    text-decoration: underline white;
+}
+.nav-item a{
+    transition: all 1s;
+}
+.nav-item:hover a{
+    text-decoration: underline white;
+}
+/*end navbar*/
+
+/*home*/
+.hero-img{
+   background-image: url(../pictuers/hero-bg.jpg);
+   background-position: center center;
+   background-size: cover;
+}
+.titel{
+    text-align: center;
+    top: 300px;
+    color: white;
+}
+.titel h1{
+    font-size: 4.5rem;
+    font-weight: 600;
+}
+.animated-text{
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.animated-text span{
+    position: relative;
+}
+
+.animated-text span::before{
+    content: "Designer";
+    color: white;
+    animation: words 20s infinite;
+}
+
+.animated-text span::after{
+    content: "";
+    position: absolute;
+    width: calc(100% + 8px);
+    height: 100%;
+    background-color:black;
+    border-left: 5px solid white;
+    right: -8px;
+    animation: cursor .8s infinite, typing 20s steps(14) infinite;
+}
+
+@keyframes cursor {
+    to{
+        border-left: 5px solid rgba(135, 135, 135, 0);
+    }
+}
+
+@keyframes words {
+    0%,20%{
+        content: "Designer";
+    }
+    21%,40%{
+        content: "Developer";
+    }
+    41%,60%{
+        content: "Freelancer";
+    }
+    61%,80%{
+        content: "Photographer";
+    }
+   
+}
+
+@keyframes typing {
+    10%,15%,30%,35%,50%,55%,70%,75%{
+        width: 0;
+    }
+    5%,20%,25%,40%,45%,60%,65%,79%{
+        width: calc(100% + 8px);
+    }
+}
+/*end home*/
+
+/*about*/
+.h5 h5{
+    position: relative;
+}
+.h5 h5::after{
+    content: "";
+    position: absolute;
+    border-bottom: 3.5px solid #0078ff;
+    width: 20%;
+    height: 55%;
+    left: 0px;
+}
+.h5 p{
+    font-family:sans-serif;
+    color: gray;
+    font-size: 18px;
+}
+/*end about*/
+
+/*Services*/
+.pragraph::after{
+    content: "";
+    position: absolute;
+    border-bottom: 4px solid #0078ff;
+    width: 40px;
+    top: 150%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.card{
+    border: 0px;
+    position: static;
+}
+.s-icon i{
+    border:9.5px solid #0078ff;
+    border-radius: 50%;
+    width: 30%;
+    padding-block: 30px;
+    transition: all 0.8s;
+}
+.s-text:hover i{
+    border:9.5px solid #abbbce;
+    background-color: #0078ff;
+    color: white;
+}
+.footer1{
+    height: 50%;
+    background-image:url(../pictuers/post-3.jpg);
+    background-size: cover;
+}
+.bg{
+    background-color: #0078ff;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.7;
+    z-index: 0;
+}
+.footer1-icon i{
+    border:12px solid #e6e3e3;
+    border-radius: 50%;
+    width: 28%;
+    padding-block: 15px;
+    color: #ffffff;
+}
+/*end Services*/
+
+/*work*/
+.w-text{
+    font-size: 13px;
+}
+.w-text span{
+    color: #0078ff;
+}
+.w-icon i{
+    color: #0078ff;
+    position: relative;
+    top: 35%;
+    border:3px solid #0078ff;
+    border-radius: 50%;
+    width: 100%;
+    padding:6.5px;
+}
+.w-img{
+    overflow: hidden;
+    position: static;
+}
+.w-img img{
+    transition: all 1.5s;
+}
+.w-img:hover img{
+    transform: scale(1.4);
+}
+.p-carousel{
+    background-image: url(../pictuers/overlay-bg.jpg);
+    background-size: cover;
+    position: relative;
+}
+.bg-blue{
+    position: absolute;
+    background-color: #0078ff;
+    opacity: 0.7;
+    width: 100%;
+    height: 100%;
+    top:0;
+}
+.img-text{
+    width: 15%;
+}
+.buttom{
+    width: 1.5% !important;
+    padding-block: 5px !important;
+}
+/*end work*/
+
+/*blog*/
+.text-1 img{
+    width: 10% !important;
+}
+.text-1 a{
+    transition: all 1s !important;
+}
+.text-1:hover a{
+    color: #0078ff !important;
+}
+.blog-a a{
+    transition: all 1s;
+}
+.blog-a:hover a{
+    color: #0078ff;
+}
+/*end blod*/
+
+/*contact*/
+.c-form h5::after{
+    content: "";
+    position: absolute;
+    border-bottom: 3.5px solid #0078ff;
+    width: 17%;
+    height: 55%;
+    left: 0px;
+    top: 60%;
+}
+.c-form button{
+    border:3px solid #0078ff;
+    transition: all 0.5s;
+}
+.c-form button:hover{
+    border:3px solid #abbbce;
+    background-color: #0078ff;
+}
+.c-get h5::after{
+    content: "";
+    position: absolute;
+    border-bottom: 3.5px solid #0078ff;
+    width: 17%;
+    height: 55%;
+    left: 0px;
+    top: 60%;
+}
+.c-get p{
+    width: 92%;
+    font-family:sans-serif;
+    line-height: 28px;
+}
+.icons-links i{
+    color: #3e8eeb;
+}
+.c-icon{
+    border:3px solid #0078ff;
+    border-radius: 50%;
+    padding: 5px 9px 12px 9px;
+    transition: all 0.8s;
+}
+.c-icon:hover{
+    border:3px solid #abbbce;
+    background-color: #0078ff;
+    color: white;
+}
+.p-carousel2{
+    background-image: url(../pictuers/overlay-bg.jpg);
+    background-size: cover;
+    position: relative;
+    height: 100%;
+}
+.bg-blue2{
+    position: absolute;
+    background-color: #0078ff;
+    opacity: 0.7;
+    width: 100%;
+    height: 100%;
+    top:0;
+}
+/*end contact*/
+
+/*footer*/
+.footer{
+    background-color: #0062D3;
+}
+/*end footer*/
